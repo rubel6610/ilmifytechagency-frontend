@@ -2,7 +2,7 @@
 
 import servicesData from "./servicesData";
 
-export default function ServiceExample({ slug }) {
+export default function ServiceBanner({ slug }) {
   
 
   const service = servicesData.find((s) => s.slug === slug);
