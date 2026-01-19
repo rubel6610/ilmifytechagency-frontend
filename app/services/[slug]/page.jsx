@@ -18,7 +18,7 @@ export default function ServiceDetails() {
   }
 
   return (
-    <main>
+    <main className="pb-8">
       {/* Service Main Content */}
       <ServiceBanner slug={service.slug} />
    
